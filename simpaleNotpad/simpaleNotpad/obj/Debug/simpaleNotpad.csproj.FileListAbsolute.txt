@@ -1,0 +1,20 @@
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\bin\Debug\simpaleNotpad.exe.config
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\bin\Debug\simpaleNotpad.exe
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\bin\Debug\simpaleNotpad.pdb
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.csproj.AssemblyReference.cache
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.Form1.resources
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.Properties.Resources.resources
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.csproj.GenerateResource.cache
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.csproj.CoreCompileInputs.cache
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.exe
+C:\Users\mohamte\Pictures\Saved Pictures\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.pdb
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\bin\Debug\simpaleNotpad.exe.config
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\bin\Debug\simpaleNotpad.exe
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\bin\Debug\simpaleNotpad.pdb
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.csproj.AssemblyReference.cache
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.Form1.resources
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.Properties.Resources.resources
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.csproj.GenerateResource.cache
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.csproj.CoreCompileInputs.cache
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.exe
+C:\Users\mohamte\Documents\c#\simpaleNotpad\simpaleNotpad\obj\Debug\simpaleNotpad.pdb
